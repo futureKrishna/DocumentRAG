@@ -19,7 +19,7 @@ def add_chunks(vector_store, chunks, file_id):
 
     for index, chunk in enumerate(chunks):
         ids.append(make_chunk_id(file_id, chunk, index))
-
+        chunk.metadata["file_id"] = str(file_id)
     vector_store.add_documents(
         documents=chunks,
         ids=ids
