@@ -1,0 +1,14 @@
+langchain-pymupdf4llm
+langchain-text-splitters
+langchain-openai
+python_dotenv
+langchain-chroma
+fastapi
+uvicorn
+python-multipart
+boto3
+sqlalchemy
+mysqlclient
+redis
+celery[redis]
+flower
