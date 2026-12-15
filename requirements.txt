@@ -9,6 +9,5 @@ python-multipart
 boto3
 sqlalchemy
 mysqlclient
-redis
 celery[redis]
 flower

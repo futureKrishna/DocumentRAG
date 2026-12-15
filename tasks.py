@@ -1,7 +1,7 @@
 from db import SessionLocal
 from models import File
 from celery_app import celery_app
-import json,tempfile,boto3,os,logging
+import tempfile,boto3,os,logging
 from uuid import UUID
 from document_loader import load_pdf
 from document_chunking import perform_chunking
@@ -82,13 +82,3 @@ def process_file(self, file_id: UUID):
                 session.commit()
 
         raise
-
-
-
-#save the downloaded file to local for testing
-# pdf_path = os.path.expanduser(f"~/Downloads/{(record.id)[:4]}_{record.filename}")
-# s3.download_file(
-#     BUCKET_NAME,
-#     s3_key,
-#     pdf_path
-# )
